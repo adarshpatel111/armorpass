@@ -1,0 +1,27 @@
+{
+  "name": "armorpass",
+  "version": "1.0.0",
+  "description": "A modern, zero-dependency password hashing toolkit with scrypt/PBKDF2, optional Argon2id, pepper support, automatic rehashing, bcrypt migration, strength scoring, and breach detection.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "require": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test tests/index.test.js"
+  },
+  "keywords": [
+    "password", "hash", "hashing", "scrypt", "pbkdf2", "argon2",
+    "bcrypt", "security", "pepper", "hibp", "strength", "encryption", "migration"
+  ],
+  "engines": { "node": ">=14" },
+  "license": "MIT",
+  "devDependencies": {
+    "bcryptjs": "^2.4.3"
+  }
+}
