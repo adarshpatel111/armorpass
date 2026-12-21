@@ -9,8 +9,11 @@
 [![license](https://img.shields.io/npm/l/armorpass.svg?style=flat-square)](./LICENSE)
 [![node](https://img.shields.io/node/v/armorpass.svg?style=flat-square)](https://nodejs.org)
 [![tests](https://img.shields.io/badge/tests-14%20passing-brightgreen?style=flat-square)](#-testing)
+[![zero deps](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](package.json)
 
-**Hash passwords with scrypt, PBKDF2, or Argon2id. Verify bcrypt hashes. Migrate silently. Score strength. Detect breaches. All in one package.**
+**Hash passwords with scrypt, PBKDF2, or Argon2id. Verify bcrypt hashes. Migrate silently. Score strength. Detect breaches. Encrypt data. All in one package.**
+
+[Install](#-install) · [Quick Start](#-quick-start) · [Features](#-features) · [API](#-api-reference) · [Migration](#-migrating-from-bcrypt) · [Testing](#-testing)
 
 </div>
 
