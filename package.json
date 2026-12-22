@@ -1,27 +1,76 @@
 {
   "name": "armorpass",
   "version": "1.0.0",
-  "description": "A modern, zero-dependency password hashing toolkit with scrypt/PBKDF2, optional Argon2id, pepper support, automatic rehashing, bcrypt migration, strength scoring, and breach detection.",
+  "description": "Modern password hashing toolkit for Node.js — scrypt, PBKDF2, optional Argon2id, pepper support, auto-rehashing, bcrypt migration, strength scoring, breach detection, and AES-256-GCM encryption. Zero runtime dependencies.",
+  "keywords": [
+    "password",
+    "hash",
+    "hashing",
+    "password-hash",
+    "password-security",
+    "scrypt",
+    "pbkdf2",
+    "argon2",
+    "argon2id",
+    "bcrypt",
+    "bcrypt-migration",
+    "pepper",
+    "salt",
+    "security",
+    "authentication",
+    "auth",
+    "hibp",
+    "pwned",
+    "strength",
+    "encryption",
+    "aes-256-gcm",
+    "migration",
+    "zero-dependency",
+    "owasp"
+  ],
+  "author": "Adarsh Patel <a.patel3348@gmail.com> (https://github.com/adarshpatel111)",
+  "license": "MIT",
+  "homepage": "https://github.com/adarshpatel111/armorpass#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adarshpatel111/armorpass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adarshpatel111/armorpass/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/adarshpatel111"
+  },
   "main": "src/index.js",
   "types": "src/index.d.ts",
   "exports": {
     ".": {
       "types": "./src/index.d.ts",
       "require": "./src/index.js",
+      "import": "./src/index.js",
       "default": "./src/index.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
-  "files": ["src"],
-  "scripts": {
-    "test": "node --test tests/index.test.js"
-  },
-  "keywords": [
-    "password", "hash", "hashing", "scrypt", "pbkdf2", "argon2",
-    "bcrypt", "security", "pepper", "hibp", "strength", "encryption", "migration"
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
   ],
-  "engines": { "node": ">=14" },
-  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/index.test.js",
+    "test:rfc": "node --test tests/rfc-vectors.test.js",
+    "test:all": "node --test tests/index.test.js tests/rfc-vectors.test.js",
+    "demo": "node demo.js",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm run test:all"
+  },
+  "engines": {
+    "node": ">=14"
+  },
   "devDependencies": {
-    "bcryptjs": "^2.4.3"
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2"
   }
 }
